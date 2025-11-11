@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>thread</title>
+    <link rel="stylesheet" href="/threadview/threadview.css" />
+  </head>
+  <body>
+    <main>
+      <div class="boardNavDesktop">
+        <span class="boardList">
+          /
+          <a href="/main-page/">main</a>
+          /
+        </span>
+      </div>
+      <div class="boardname">
+        <p>BetaVersion</p>
+      </div>
+      <hr />
+      <div id="togglePostFormLink" class="boardNavDesktop">
+        [<a href="#" id="startnewreply" class="replytoT{THREAD_ID}">Reply to Thread</a>]
+      </div>
+
+      <form  class="replyform" id="replyform">
+        <table class="threadtable">
+          <tbody>
+            <tr data-type="name">
+              <td class="td">Name</td>
+              <td>
+                <input
+                  name="username"
+                  type="text"
+                  tabindex="1"
+                  placeholder="Anonymous"
+                />
+              </td>
+            </tr>
+            <tr data-type="Options">
+              <td class="td">Options</td>
+              <td>
+                <input name="Options" type="text" tabindex="2" />
+              </td>
+            </tr>
+          <tr data-type="Subject">
+          <td class="td">Subject</td>
+          <td>
+            <input name="Subject" type="text" tabindex="3" />
+          </td>
+        </tr>
+        <tr data-type="Comment">
+          <td class="td">Comment</td>
+          <td>
+            <textarea
+              name="Comment"
+              cols="48"
+              rows="4"
+              wrap="soft"
+              tabindex="4"
+              id="textarea"
+            ></textarea>
+          </td>
+        </tr>
+        </tr>
+              <td class="td">post your Reply</td>
+              <td>
+                <input
+                  type="submit"
+                  enctype="multipart/form-data"
+                  value="post"
+                  style="width: fit-content"
+                  class="postbtn"
+                  id="postbtn"
+                />
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </form>
+      <hr />
+      <div class="board" id="board">
+        <span>
+         <a href="/main-page/" id="update" class="updatebtn">Update </a>
+        </span>
+        <div class="thread" id="{THREAD_ID}">
+  <div class="postContainer opContainer" id="D{THREAD_ID}">
+     <div id="{THREAD_ID}" class="post op">
+   <div class="file" id="f{THREAD_ID}">
+        <div class="fileText" id="fT{THREAD_ID}">
+          File:
+          <a href="{THREAD_IMAGE}" target="_blank"
+            >{THREAD_FILENAME}</a
+          >
+          ({THREADIMAGE_SIZE})
+        </div>
+        <a
+          class="fileThumb"
+          href="{THREAD_IMAGE}"
+          target="_blank"
+          ><img
+            src="{THREAD_IMAGE}"
+            alt="{THREADIMAGE_SIZE}"
+            data-md5="PF0CQIBFfb/L2DlgggP4AA=="
+            style="height: 250px; width: 250px"
+            loading="lazy"
+          />
+          <div data-tip="" data-tip-cb="mShowFull" class="mFileInfo mobile">
+            {THREADIMAGE_SIZE} 
+          </div></a
+        >
+      </div>
+      <div class="postInfo desktop" id="pi{THREAD_ID}">
+        <span class="subject"></span>
+        <span class="nameBlock"
+          ><span class="name">{THREAD_USERNAME}</span>
+          <span class="posteruid id_8qzA7Lz7"
+            >(ID:
+            <span
+              class="hand"
+              title="Highlight posts by this ID"
+              style="background-color: rgb(230, 191, 88); color: black"
+              >random</span
+            >)</span
+          >
+        </span>
+        <span class="" data-utc="{THREAD_UTCTIME}"
+          >{THREAD_DATETIME}</span>
+             [<a
+             id="replylink"
+              href="#"
+              class="replylink"
+              >Reply</a
+            >]</span
+          ></span
+        ><a href="#" class="postMenuBtn" title="Post menu" data-cmd="post-menu"
+          > ▶</a
+        >
+      </div>
+      <blockquote class="postMessage" id="m{THREAD_ID}">
+        {THREAD_COMMENT}
+      </blockquote>
+    </div>
+  </div>
+    </main>
+     <script src="/threadview/threadview.js"></script>
+  </body>
+</html>

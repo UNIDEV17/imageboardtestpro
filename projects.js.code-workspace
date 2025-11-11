@@ -1,0 +1,15 @@
+{
+	"folders": [
+		{
+			"path": "../.."
+		},
+		{
+			"path": "../../../../../../../xampp/htdocs/test"
+		}
+	],
+	"settings": {
+		"files.associations": {
+			"upload.C": "cpp"
+		}
+	}
+}

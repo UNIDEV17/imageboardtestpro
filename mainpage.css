@@ -1,0 +1,226 @@
+body {
+  background: #ffffee url(../images/fade.png) top center repeat-x;
+  color: #800000;
+  font-family: arial, helvetica, sans-serif;
+  font-size: 10pt;
+  margin-left: 0;
+  margin-right: 0;
+  margin-top: 5px;
+  padding-left: 5px;
+  padding-right: 5px;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+main {
+  margin: 10px;
+}
+
+.boardname {
+  font-family: Tahoma, sans-serif;
+  font-size: 28px;
+  font-weight: bold;
+  letter-spacing: -2px;
+  margin-top: 0px;
+  text-align: center;
+}
+.adspace {
+  font-family: Tahoma, sans-serif;
+  font-size: 18px;
+  text-align: center;
+}
+
+.postform {
+  display: none;
+  margin-top: 0em;
+  unicode-bidi: isolate;
+  margin: 3px;
+  padding: 5px;
+}
+
+table {
+  display: flex;
+  justify-content: center;
+  border-collapse: separate;
+  box-sizing: border-box;
+  text-indent: initial;
+  unicode-bidi: isolate;
+  border-spacing: 2px;
+  border-color: gray;
+  vertical-align: middle;
+}
+
+.postFile {
+  border: none;
+}
+
+.td {
+  background-color: #ea8;
+  color: #800;
+  font-weight: bold;
+  border: 1px solid #800;
+  padding: 0 5px;
+  font-size: 10pt;
+}
+
+input,
+textarea {
+  outline: none;
+  margin: 0px;
+  margin-right: 2px;
+  padding: 2px 4px 3px 4px;
+  border: 1px solid #aaa;
+  font-family: arial, helvetica, sans-serif;
+  font-size: 10pt;
+}
+input:not(
+  [type="image" i],
+  [type="range" i],
+  [type="checkbox" i],
+  [type="radio" i]
+) {
+  overflow-clip-margin: 0px !important;
+  overflow: clip !important;
+}
+input[type="submit" i] {
+  appearance: auto;
+  user-select: none;
+  text-align: center;
+  cursor: default;
+  box-sizing: border-box;
+  white-space: pre;
+  padding-block: 1px;
+  padding-inline: 6px;
+  border-width: 1px;
+}
+input[type="submit" i]:hover {
+  outline: none;
+  font-family: arial, helvetica, sans-serif;
+  filter: brightness(95%);
+}
+
+div {
+  display: block;
+  unicode-bidi: isolate;
+}
+
+div.op {
+  display: inline;
+}
+
+.postContainer {
+  display: inline;
+  padding: 10px;
+}
+div.post {
+  margin: 4px 0;
+  overflow: hidden;
+}
+
+div.post div.file {
+  display: inline;
+}
+.extButton.threadHideButton {
+  float: left;
+  margin-right: 5px;
+  margin-top: -3px;
+}
+
+.extButton {
+  cursor: pointer;
+}
+.extButton,
+img.pointer {
+  width: 18px;
+  height: 18px;
+}
+
+.fileText {
+  max-width: 600px;
+  white-space: nowrap;
+}
+
+form {
+  display: block;
+  margin-top: 0em;
+  unicode-bidi: isolate;
+}
+a,
+a:visited {
+  text-decoration: none;
+}
+#togglePostFormLink {
+  font-size: 22px;
+  font-weight: bold;
+  text-align: center;
+}
+#boardNavDesktop {
+  font-size: 9pt;
+  color: #b86;
+  display: block;
+}
+#boardNavDesktop a {
+  font-weight: normal;
+  padding: 1px;
+  text-decoration: none;
+  color: #800000;
+}
+div.post div.file .fileThumb {
+  float: left;
+  margin-left: 20px;
+  margin-right: 20px;
+  margin-top: 3px;
+  margin-bottom: 5px;
+}
+hr {
+  width: 100%;
+  border: none;
+  border-top: 1px solid #d9bfb7;
+  height: 0;
+}
+
+.thread {
+  margin: 0px;
+  clear: both;
+}
+.board {
+  display: block;
+  margin: 5px;
+}
+
+.postContainer {
+  display: inline;
+  padding: 10px;
+}
+
+.postinfoContainer {
+  display: flex;
+  flex-direction: row;
+  margin: 5px;
+}
+
+.imagepost {
+  height: 159px;
+  width: 249px;
+  float: left;
+  margin-left: 20px;
+  margin-right: 20px;
+  margin-top: 3px;
+  margin-bottom: 5px;
+}
+blockquote {
+  display: block;
+  margin-block-start: 1em;
+  margin-block-end: 1em;
+  margin-inline-start: 40px;
+  margin-inline-end: 40px;
+  unicode-bidi: isolate;
+}
+
+.commentpostdiv {
+  display: block;
+  padding-left: 20px;
+  padding-top: 5px;
+}

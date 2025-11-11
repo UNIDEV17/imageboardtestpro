@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>loginpage</title>
+        <link rel="stylesheet" href="/log-in/loginpage.css">
+  </head>
+  <body>
+    <div class="main">
+      <main>
+        <div class="loginform" id="loginform">
+                      <form  class="form">
+            <legend>
+              <fieldset>
+                <div class="login-username">
+                  <label for="username"> Enter your Username:</label>
+                  <input type="text" class="username" name="username" id="username" >                
+                </div>
+                <br>
+                <div class="login-email">
+                  <label for="username"> Enter your Email:</label>
+                  <input type="email" class="email" name="email" id="email"  placeholder="youremail@mail">                
+                </div>
+                <br>
+                <div class="login-password">
+                  <label for="password"> Enter your Password:</label>
+                  <input type="password" id="password" name="password" autocomplete ="password" >                
+                </div>
+                <div class="errormassage" id="errormassage">
+                </div>
+                <br>
+                <div class="login-Btn">
+                  <button  type="submit"  id="login-Btn" class="login-Btn">log-in</button>                
+                </div>
+              </fieldset>
+            </legend>
+          </form>
+        </div>
+      </main>
+        <script src="/log-in/loginpage.js"></script>
+  </body>
+</html>

@@ -1,0 +1,32 @@
+body {
+  font-family: Tahoma, sans-serif;
+}
+
+.form {
+  display: flex;
+  justify-content: center;
+  margin: 12px;
+  padding: 20px;
+  align-self: center;
+  align-content: center;
+}
+.invaild {
+  border: red 2px solid;
+  color: red;
+}
+
+input {
+  padding: 2px;
+  display: inline-block; /* Or block, depending on your layout */
+  text-decoration: none; /* Remove the default underline */
+}
+.vaildform {
+  border: green 1px solid;
+}
+.invaildform {
+  border: red 1px dashed;
+}
+
+input:focus {
+  outline: none;
+}
